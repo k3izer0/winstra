@@ -35,6 +35,6 @@ by myself. The same applies to future contributions!*/
 static void activate () {}
 
 int main (int argc, char **argv) {
-    printf("wQA");
+    printf("testts");
     return 0;
 }
