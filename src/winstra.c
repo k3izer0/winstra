@@ -19,6 +19,7 @@ looks to them and be customizeable.
 - light mode
 - dark mode
 - customizeability
+- Custom icons 
 */
 
 /*================= AI DISCLAIMER ======================
@@ -32,8 +33,19 @@ by myself. The same applies to future contributions!*/
 #include <stdlib.h>
 #include <gtk/gtk.h>
 
-static void activate () {}
+static void activate () {
 
+
+
+    
+}
+
+static void draw_ui () {
+
+
+
+
+}
 int main (int argc, char **argv) {
     printf("testts");
     return 0;
