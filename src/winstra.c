@@ -34,7 +34,9 @@ by myself. The same applies to future contributions!*/
 #include <gtk/gtk.h>
 
 static void activate () {
+    
 
+    
 
 
     
@@ -46,6 +48,7 @@ static void draw_ui () {
 
 
 }
+
 int main (int argc, char **argv) {
     printf("testts");
     return 0;
