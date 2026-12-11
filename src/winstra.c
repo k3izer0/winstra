@@ -8,18 +8,15 @@ explainations might be a bit tough
 to understand */
 
 /*===============intro to the project==================
-WINSTRA is a desktop file manager 
-inspired by existing Linux file
-managers. It is supposed to have simmilar
-looks to them and be customizeable. 
+WINSTRA is supposed to be an app launcher simmilar to rofi
+or other linux app launchers. 
 
-[PLANNED FEATURES:]
-- Matugen integration (adaptive background and icons)
+[planned features]:
+
+- matugen integration
+- animations 
+- customization
 - frosted glass
-- light mode
-- dark mode
-- customizeability
-- Custom icons 
 */
 
 /*================= AI DISCLAIMER ======================
@@ -33,23 +30,8 @@ by myself. The same applies to future contributions!*/
 #include <stdlib.h>
 #include <gtk/gtk.h>
 
-static void activate () {
-    
-
-    
-
-
-    
-}
-
-static void draw_ui () {
-
-
-
-
-}
-
-int main (int argc, char **argv) {
-    printf("testts");
+int main(int argc, char **argv)
+{
+    puts("udhuiodsh");
     return 0;
 }
